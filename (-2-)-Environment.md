@@ -1,4 +1,4 @@
-## How to install.
+## How to install
 Download all the files and place them next to the games executable.\
 https://github.com/NathanLithia/EA1-Mod-Env
 
