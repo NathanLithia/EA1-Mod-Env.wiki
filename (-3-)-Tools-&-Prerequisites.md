@@ -9,11 +9,11 @@ https://github.com/dnSpy/dnSpy
 For writing & compiling code.\
 https://visualstudio.microsoft.com
 
-## Documentation
 **Unity Asset Bundle Extractor**\
 For extracting & patching game assets.\
 https://github.com/DerPopo/UABE
 
+## Documentation
 **Unity 5.6.5p1 Documentation**\
 For referencing Unity API.\
 https://docs.unity3d.com/560/Documentation/Manual/UnityOverview.html
