@@ -9,4 +9,4 @@ Script Loader by ...\
 Runtime Unity Editor by ...\
 DXVK by ...\
 Framerate cap script by NathanLithia\
-Shadow toggle script by NathanLithia\
+Shadow toggle script by NathanLithia
