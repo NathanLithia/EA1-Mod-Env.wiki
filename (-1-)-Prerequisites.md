@@ -17,6 +17,7 @@ https://github.com/DerPopo/UABE
 **Unity 5.6.5p1 Documentation**\
 For referencing Unity API.\
 https://docs.unity3d.com/560/Documentation/ScriptReference/index.html
+https://docs.unity3d.com/560/Documentation/Manual/CreatingAndUsingScripts.html
 
 **BepInEx Documentation**\
 For referencing BepInEx API.\
