@@ -2,7 +2,7 @@ You will require the following or equivalent:
 
 ## Tools
 **DNSpy**\
-For viewing disassembled game code.\
+For viewing & disassembling game code.\
 https://github.com/dnSpy/dnSpy
 
 **Microsoft Visual Studio**\
