@@ -1,6 +1,6 @@
 **How to install the environment.**\
-Download all the files and place them next to the games executable.
-https://github.com/NathanLithia/EA1-Mod-Env \
+Download all the files and place them next to the games executable.\
+https://github.com/NathanLithia/EA1-Mod-Env
 
 **What's Included in the environment?**\
 BepInEx by ...\
