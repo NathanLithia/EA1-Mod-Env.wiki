@@ -2,7 +2,7 @@
 Download all the files and place them next to the games executable.\
 https://github.com/NathanLithia/EA1-Mod-Env
 
-## What's Included in the environment?
+## What's Included?
 BepInEx by ...\
 Configuration Loader by ...\
 Script Loader by ...\
