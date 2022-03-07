@@ -9,6 +9,10 @@ https://github.com/dnSpy/dnSpy
 For writing & compiling code.\
 https://visualstudio.microsoft.com
 
+**Microsoft Visual Studio Code**\
+A neat text editor for writing scripts.\
+https://code.visualstudio.com
+
 **Unity Asset Bundle Extractor**\
 For extracting & patching game assets.\
 https://github.com/DerPopo/UABE
