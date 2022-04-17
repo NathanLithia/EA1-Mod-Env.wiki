@@ -13,8 +13,7 @@ I chose the shadowDistance variable for this example because I think its an easy
 So our variable we chose is `QualitySettings.shadowDistance` and we are going to use that to turn shadows on and off.\
 For our on/off states we are going to set the values of\
 `QualitySettings.shadowDistance = 0;` to turn shadows off\
-`QualitySettings.shadowDistance = 1024;` to turn shadows on\
-
+`QualitySettings.shadowDistance = 1024;` to turn shadows on
 ```cs
 // #name My First Shadows
 // #author Anonymous
