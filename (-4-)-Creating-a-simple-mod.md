@@ -18,7 +18,13 @@ Right click **Dependencies** and **Add Project Reference**\
 Navigate to `\game\executiveassault64_Data\Managed` and select & add all **.dll** files and press **ok**\
 ![image](https://user-images.githubusercontent.com/10991641/216832893-2eafdc37-37ce-4e9d-9390-7f7e6688c977.png)
 
+You should now be able to write code following the simple script guide but like the following:\
+![image](https://user-images.githubusercontent.com/10991641/216833064-b5a34032-9f16-4bd0-8023-78a034a45e14.png)
+
+Build your code into a .dll file with the build menu.\
+![image](https://user-images.githubusercontent.com/10991641/216833112-f94e4e86-d59c-45b9-8ec6-e2bed8680a9b.png)
+
+Congratulations! you have built your first mod. you can now copy & load it into the Bepinex plugins folder.
+![image](https://user-images.githubusercontent.com/10991641/216833188-a1df7c69-bf5a-4c18-a069-9044987ff4c6.png)
 
 
-## Creating the code
-...
