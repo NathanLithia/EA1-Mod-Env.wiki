@@ -14,7 +14,7 @@ Set the Unity version to **5.6.5** as that is what the game uses. (**Unity 5.6.5
 Right click **Dependencies** and **Add Project Reference**\
 ![image](https://user-images.githubusercontent.com/10991641/216832789-36168720-a4ea-4ede-acdb-8523dbb84b54.png)
 
-Navigate to `\game\executiveassault64_Data\Managed` and select & add all .dll files\
+Navigate to `\game\executiveassault64_Data\Managed` and select & add all .dll files and press **ok**\
 ![image](https://user-images.githubusercontent.com/10991641/216832893-2eafdc37-37ce-4e9d-9390-7f7e6688c977.png)
 
 
