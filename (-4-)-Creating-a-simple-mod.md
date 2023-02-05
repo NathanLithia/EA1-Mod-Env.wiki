@@ -1,5 +1,4 @@
-WIP
-## Setting up Visual Studio Enviroment
+## Setting up Visual Studio Environment
 Install Visual Studio templates by running this command:\
 `dotnet new -i BepInEx.Templates --nuget-source https://nuget.bepinex.dev/v3/index.json`
 
