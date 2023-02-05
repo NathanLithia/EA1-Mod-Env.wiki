@@ -8,7 +8,7 @@ Select Bepinex 5 template in Visual Studio, or whatever version you have install
 
 ![image](https://user-images.githubusercontent.com/10991641/216832383-394b2e46-c0b4-47ee-9bb3-9f73347f88a1.png)
 
-Set the Unity version to 5.6.5 as that is what the game uses.
+Set the Unity version to 5.6.5 as that is what the game uses (Unity 5.6.5p1_b5fcd78dd1ab).
 ![image](https://user-images.githubusercontent.com/10991641/216832630-f100cbd2-8526-47f1-b009-88e06e58597d.png)
 
 
